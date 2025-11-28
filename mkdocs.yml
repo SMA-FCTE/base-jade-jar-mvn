@@ -1,0 +1,7 @@
+site_name: Base JADE maven
+site_url: https://sma-fcte.github.io/base-jade-jar-mvn/
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
