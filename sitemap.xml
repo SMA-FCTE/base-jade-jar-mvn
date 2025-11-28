@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://ciro-c.github.io/ciro/</loc>
+         <loc>https://sma-fcte.github.io/base-jade-jar-mvn/</loc>
          <lastmod>2025-11-28</lastmod>
     </url>
     <url>
-         <loc>https://ciro-c.github.io/ciro/dependencies/</loc>
+         <loc>https://sma-fcte.github.io/base-jade-jar-mvn/dependencies/</loc>
          <lastmod>2025-11-28</lastmod>
     </url>
     <url>
-         <loc>https://ciro-c.github.io/ciro/how_works/</loc>
+         <loc>https://sma-fcte.github.io/base-jade-jar-mvn/how_works/</loc>
          <lastmod>2025-11-28</lastmod>
     </url>
     <url>
-         <loc>https://ciro-c.github.io/ciro/launch_agents/</loc>
+         <loc>https://sma-fcte.github.io/base-jade-jar-mvn/launch_agents/</loc>
          <lastmod>2025-11-28</lastmod>
     </url>
 </urlset>
